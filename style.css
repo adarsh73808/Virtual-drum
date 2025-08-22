@@ -1,0 +1,168 @@
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    font-family: "Arvo", cursive;
+    background: radial-gradient(circle at 60% 40%, #1e3c2b 0%, #145a32 70%, #013220 100%);
+    color: #f5f5f5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    box-sizing: border-box;
+    letter-spacing: 0.7px;
+    transition: background 0.7s;
+    /* Add a subtle pattern overlay */
+    position: relative;
+    overflow-x: hidden;
+}
+
+body::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.08;
+    background-image: url("https://www.transparenttextures.com/patterns/diagmonds-light.png");
+    z-index: 0;
+}
+h1 {
+    font-size: 4rem;
+    color: #fff;
+    font-family: "Arvo", cursive;
+    text-shadow:
+        3px 0 8px #DA0463,
+        0 4px 16px #013220,
+        0 0 10px #DBEDF3;
+    letter-spacing: 2px;
+    margin-top: 40px;
+    margin-bottom: 30px;
+    /* Removed background-clip and text-fill-color for sharper text */
+    background: linear-gradient(90deg, #DA0463 10%, #DBEDF3 90%);
+    filter: drop-shadow(0 2px 8px #013220);
+    transition: text-shadow 0.3s, filter 0.3s;
+}
+.a{
+    background-image:url("images/tom1.png") ;
+}
+.d{
+    background-image: url("images/tom2.png");
+}
+.g{
+    background-image: url("images/tom3.png");
+}
+.r{
+    background-image: url("images/tom4.png");
+}
+.s{
+    background-image: url("images/snare.png");
+}
+.h{
+    background-image: url("images/crash.png");
+}
+.m{
+    background-image: url("images/kick.png");
+}
+footer {
+    background: linear-gradient(90deg, #013220 60%, #145a32 100%);
+    color: #f5f5f5;
+    text-align: center;
+    padding: 28px 0 22px 0;
+    font-family: "Arvo", cursive;
+    font-size: 1.2rem;
+    letter-spacing: 1px;
+    border-top: 3px solid #DA0463;
+    box-shadow: 0 -4px 24px rgba(218,4,99,0.10), 0 -1px 8px #013220;
+    position: relative;
+    z-index: 1;
+}
+
+footer a {
+    color: #DA0463;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+    transition: color 0.2s, text-shadow 0.2s;
+    text-shadow: 0 2px 8px #013220, 0 0 6px #DBEDF3;
+    border-bottom: 2px solid transparent;
+    padding-bottom: 2px;
+    border-radius: 2px;
+}
+
+footer a:hover, footer a:focus {
+    color: #DBEDF3;
+    text-shadow: 0 2px 16px #DA0463, 0 0 12px #DBEDF3;
+    border-bottom: 2px solid #DA0463;
+    background: rgba(218,4,99,0.08);
+    outline: none;
+}
+.ada {
+    margin: 8% auto 4% auto;
+    padding: 32px 48px;
+    background: linear-gradient(120deg, #DA0463 10%, #013220 90%);
+    border-radius: 24px;
+    box-shadow: 0 8px 32px rgba(218,4,99,0.18), 0 2px 12px #013220;
+    color: #fff;
+    font-family: "Arvo", cursive;
+    font-size: 2rem;
+    letter-spacing: 1.2px;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+    transition: box-shadow 0.3s, background 0.4s;
+}
+
+.ada:hover, .ada:focus {
+    box-shadow: 0 16px 48px rgba(218,4,99,0.28), 0 4px 24px #013220;
+    background: linear-gradient(120deg, #DBEDF3 10%, #DA0463 90%);
+    color: #013220;
+}
+.pressed {
+    box-shadow: 0 8px 32px #DA0463, 0 2px 12px #013220;
+    opacity: 0.7;
+    filter: brightness(1.2) saturate(1.3) blur(0.5px);
+    border-color: #DBEDF3;
+    background: linear-gradient(120deg, #DBEDF3 40%, #DA0463 100%);
+    transition: 
+        box-shadow 0.2s,
+        opacity 0.2s,
+        filter 0.2s,
+        border-color 0.2s,
+        background 0.2s;
+}
+.drum {
+    outline: none;
+    border: 6px solid #DA0463;
+    font-size: 3.5rem;
+    font-family: 'Arvo', cursive;
+    line-height: 2.2;
+    font-weight: 900;
+    color: #fff;
+    text-shadow: 2px 2px 8px #DA0463, 0 0 10px #DBEDF3;
+    border-radius: 50%;
+    display: inline-block;
+    width: 140px;
+    height: 140px;
+    text-align: center;
+    margin: 18px 15px;
+    background-color: #1e3c2b;
+    background-size: 70% 70%;
+    background-repeat: no-repeat;
+    background-position: center;
+    box-shadow: 0 8px 24px rgba(218,4,99,0.25), 0 2px 8px #013220;
+    transition: transform 0.15s, box-shadow 0.15s, background 0.3s;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+
+.drum.a, .drum.d, .drum.g, .drum.r, .drum.s, .drum.h, .drum.m {
+    background-blend-mode: lighten;
+}
+
+.drum:hover, .drum:focus {
+    transform: scale(1.07) rotate(-2deg);
+    box-shadow: 0 12px 32px rgba(218,4,99,0.35), 0 4px 16px #013220;
+    filter: brightness(1.1) saturate(1.2);
+    color: #DBEDF3;
+}
